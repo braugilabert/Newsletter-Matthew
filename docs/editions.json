@@ -17,5 +17,15 @@
     "news_title": "España: cinco noticias de la semana",
     "file": "editions/2026-W48.html",
     "demo": false
+  },
+  {
+    "id": "2026-W49",
+    "date": "2026-12-03",
+    "title": "New days that disappear",
+    "questions": 18,
+    "subjects": 6,
+    "news_title": "España: cinco noticias de la semana",
+    "file": "editions/2026-W49.html",
+    "demo": false
   }
 ]

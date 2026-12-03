@@ -1,0 +1,365 @@
+Matt's Newsletter | 2026-W49 | 3 December 2026
+
+Try the questions before the answer key.
+
+
+01. Neuropsychology case files
+Symptoms, brain regions and the most likely syndrome.
+
+1.1. New days that disappear
+After bilateral medial temporal injury from encephalitis, a patient repeatedly forgets conversations held minutes earlier, although digit span and old motor skills remain relatively good. Which pairing fits?
+
+A. Frontal retrieval dysfunction with poor strategic organisation
+
+B. Diencephalic amnesia with primary source-monitoring difficulties
+
+C. Anterograde declarative amnesia; hippocampal memory systems
+
+D. Attention-related encoding failure without a storage deficit
+
+1.2. A familiar face becomes unfamiliar
+After a right occipitotemporal infarct, a patient cannot recognise familiar people by face, but identifies them by voice and can describe facial features. Which pairing fits best?
+
+A. Prosopagnosia; ventral occipitotemporal face-processing network
+
+B. Associative visual object agnosia; left ventral temporal pathway
+
+C. Semantic memory impairment for people across modalities
+
+D. Apperceptive visual agnosia affecting face and object perception
+
+1.3. Seen but not recognised
+Following bilateral ventral occipitotemporal injury, a patient can copy an object drawing but cannot identify the pictured object. Recognition by touch is intact. They also fail to match a visually presented object to its function without naming it. Which pairing is most likely?
+
+A. Associative visual agnosia; ventral visual recognition pathways
+
+B. Apperceptive visual agnosia with impaired visual-form integration
+
+C. Optic aphasia with preserved nonverbal visual recognition
+
+D. Semantic memory degradation across visual and tactile modalities
+
+
+02. Mental health case files
+Fictional diagnostic cases: DSM-5-TR and ICD-11.
+
+2.1. Fear of the next unexpected episode
+DSM-5-TR. An adult has recurrent unexpected surges of intense fear with palpitations, shaking, breathlessness and dizziness, peaking within minutes. For two months they have worried persistently about another attack and changed daily activities to avoid one. Which diagnosis best fits this fictional case?
+
+A. Agoraphobia without recurrent unexpected panic attacks
+
+B. Panic disorder
+
+C. Generalized anxiety disorder
+
+D. Social anxiety disorder
+
+2.2. When escape feels difficult
+DSM-5-TR. For nine months, an adult avoids buses and crowded queues because escape or help might be difficult if they become dizzy or panicky. They need a companion, the fear is disproportionate and life is substantially restricted. Which diagnosis best fits this fictional case?
+
+A. Panic disorder without agoraphobia
+
+B. Agoraphobia
+
+C. Social anxiety disorder
+
+D. Specific phobia, situational type
+
+2.3. The feared judgement
+DSM-5-TR. For a year, an adult fears conversations and meetings because others may notice trembling and judge them negatively. These settings consistently provoke anxiety, are avoided or endured with distress, and disrupt work. Which diagnosis best fits this fictional case?
+
+A. Social anxiety disorder
+
+B. Agoraphobia
+
+C. Generalized anxiety disorder
+
+D. Avoidant personality disorder
+
+
+03. Neuroscience
+Neurotransmitters, circuits and how the brain works.
+
+3.1. Alertness and noradrenaline
+A manipulation reduces widespread forebrain noradrenaline signalling and alters task-dependent arousal. Which nucleus is the most direct candidate source, rather than a serotonergic, dopaminergic or cholinergic source?
+
+A. Locus coeruleus
+
+B. Dorsal raphe nucleus
+
+C. Ventral tegmental area
+
+D. Pedunculopontine nucleus
+
+3.2. Improvement without remembering practice
+A patient with bilateral hippocampal injury improves across repeated motor-skill trials but cannot remember the practice sessions. Which additional deficit most closely fits this dissociation?
+
+A. Poor motor sequence improvement with relatively preserved episodic learning
+
+B. Poor acquisition of new episodic relations despite improved motor performance
+
+C. Poor immediate digit span as the principal deficit with intact delayed episodic retention
+
+D. Loss of familiar object meanings with preserved new event learning
+
+3.3. Amygdala beyond fear
+A region responds during learning about both threatening and rewarding cues, with its response affected by biological significance. Which description best avoids treating that region as a detector of fear alone?
+
+A. Rapid detection of aversive value with rewarding cues processed through a separate unaffected system
+
+B. Learning about biologically significant cues and contributing to emotional responses
+
+C. Maintenance of the conscious emotional label independently of learned cue significance
+
+D. Generation of autonomic fear responses rather than learning cue-outcome relations
+
+
+04. Psychotherapy toolkit
+Methods, origins and the language of therapy.
+
+4.1. Testing a prediction
+A client predicts that asking a question will lead to ridicule. With a therapist, they plan a manageable test and compare the result with the prediction. What is this?
+
+A. Cognitive restructuring through a thought record without an in-session or real-world test
+
+B. A behavioural experiment
+
+C. Activity scheduling designed primarily to increase reinforcement
+
+D. Graded exposure undertaken without specifying the prediction being tested
+
+4.2. Getting moving again
+Which example best illustrates behavioural activation?
+
+A. Testing the accuracy of a feared social prediction
+
+B. Scheduling a small meaningful activity and reviewing its effect
+
+C. Teaching a coping routine before exposure to a feared cue
+
+D. Recording automatic thoughts before deciding whether any activity is worthwhile
+
+4.3. Looking for evidence
+Which question best represents collaborative cognitive reappraisal?
+
+A. How could you replace that thought with a more encouraging interpretation?
+
+B. What evidence supports this thought, and what evidence complicates it?
+
+C. Which action would best express your values even if the thought remains?
+
+D. What earlier relationship might this expectation be repeating?
+
+
+05. A little Gaeilge
+Towards B1: messages, meaning and grammar in context.
+
+5.1. A change at the clinic
+Read: Ní bheidh an dochtúir ar fáil amárach. Tá coinne nua curtha in áirithe duit don Aoine. Cuir glaoch orainn mura n-oireann sé sin duit. What should the patient do if Friday is unsuitable?
+
+A. Attend tomorrow’s original appointment
+
+B. Phone the clinic to discuss the replacement
+
+C. Assume the Friday appointment is cancelled
+
+D. Wait for the doctor to visit their home
+
+5.2. A future decision, not a past report
+Complete the firm future decision: Ní ___ mé ticéad amárach; tá ceann agam cheana féin. Choose 'will buy' in the required negative construction.
+
+A. cheannóidh
+
+B. cheannaíonn
+
+C. cheannaigh
+
+D. cheannódh
+
+5.3. The condition for joining
+Read: Tá an cheardlann saor in aisce, ach caithfidh tú clárú roimh Dé hAoine. Ní bheidh cead ag daoine gan chlárú freastal uirthi. What must a participant do?
+
+A. Register before Friday despite the workshop being free
+
+B. Pay at the door instead of registering
+
+C. Wait until Friday to see whether registration is needed
+
+D. Attend without registering because there is no charge
+
+
+06. Music theory, finally
+A few minutes of practice count. Start here.
+
+6.1. The smallest keyboard step
+How many semitones separate adjacent keys on a conventionally tuned piano, including black keys?
+
+A. Two
+
+B. One
+
+C. Half a semitone
+
+D. Three
+
+6.2. An octave
+How many semitones are in a standard Western octave?
+
+A. Seven
+
+B. Twelve
+
+C. Eleven
+
+D. Thirteen
+
+6.3. The treble staff
+In treble clef, what are the staff lines from bottom to top?
+
+A. E G B D F
+
+B. F A C E G
+
+C. G B D F A
+
+D. D F A C E
+
+
+07. España: cinco noticias de la semana
+
+La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’
+EL PAÍS — España | 2 de diciembre de 2026
+https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html
+
+García-Page cree que es el momento de una mujer al frente del PSOE y pide que el congreso sea después de las municipales y autonómicas
+EL PAÍS — España | 2 de diciembre de 2026
+https://elpais.com/espana/elecciones-generales/2026-12-02/garcia-page-cree-que-es-el-momento-de-una-mujer-al-frente-del-psoe-y-pide-que-el-congreso-sea-despues-de-las-elecciones.html
+
+El Constitucional limita los intereses que puede cobrar Hacienda tras repetir una liquidación de impuestos
+elDiario.es — Política | 2 de diciembre de 2026
+https://www.eldiario.es/politica/constitucional-limita-intereses-cobrar-hacienda-repetir-liquidacion-impuestos_1_13710030.html
+
+El PP vería "extraño" que Vox no entrara en el Gobierno y aboga por un acuerdo de legislatura que dé estabilidad
+Europa Press — Nacional | 3 de diciembre de 2026
+https://www.europapress.es/nacional/noticia-pp-veria-extrano-vox-no-entrara-gobierno-aboga-acuerdo-legislatura-estabilidad-20261203093724.html
+
+Vox espera culminar las negociaciones para formar gobierno con el PP en diciembre
+Europa Press — Nacional | 2 de diciembre de 2026
+https://www.europapress.es/nacional/noticia-vox-espera-culminar-negociaciones-formar-gobierno-pp-diciembre-20261202151116.html
+
+
+ANSWER KEY AND WORKED EXAMPLES
+
+1.1. New days that disappear
+After bilateral medial temporal injury from encephalitis, a patient repeatedly forgets conversations held minutes earlier, although digit span and old motor skills remain relatively good. Which pairing fits?
+Answer: C. Anterograde declarative amnesia; hippocampal memory systems
+Bilateral medial temporal damage can severely disrupt new declarative learning while sparing aspects of immediate memory and procedural learning.
+Worked example / practice: Remembering how to ride a bicycle but forgetting meeting the instructor illustrates different memory systems.
+
+1.2. A familiar face becomes unfamiliar
+After a right occipitotemporal infarct, a patient cannot recognise familiar people by face, but identifies them by voice and can describe facial features. Which pairing fits best?
+Answer: A. Prosopagnosia; ventral occipitotemporal face-processing network
+A selective face-recognition difficulty despite adequate basic vision suggests prosopagnosia. Right-sided or bilateral ventral visual-network damage may be involved.
+Worked example / practice: Recognising a friend by their voice while failing to recognise their face helps distinguish a face-processing problem from a general memory problem.
+
+1.3. Seen but not recognised
+Following bilateral ventral occipitotemporal injury, a patient can copy an object drawing but cannot identify the pictured object. Recognition by touch is intact. They also fail to match a visually presented object to its function without naming it. Which pairing is most likely?
+Answer: A. Associative visual agnosia; ventral visual recognition pathways
+Preserved copying suggests enough perceptual processing to form a representation, while access to object meaning from vision is impaired. Naming and semantic abilities must also be assessed.
+Worked example / practice: If the same object can be recognised by touch, the difficulty is more specific to visual recognition than to loss of all object knowledge.
+
+2.1. Fear of the next unexpected episode
+DSM-5-TR. An adult has recurrent unexpected surges of intense fear with palpitations, shaking, breathlessness and dizziness, peaking within minutes. For two months they have worried persistently about another attack and changed daily activities to avoid one. Which diagnosis best fits this fictional case?
+Answer: B. Panic disorder
+Panic disorder involves recurrent unexpected panic attacks plus at least a month of persistent concern or maladaptive behaviour change. A panic attack alone is not the same as panic disorder.
+Worked example / practice: Distinguish unexpected attacks from fear occurring only during a specific phobic or social situation.
+
+2.2. When escape feels difficult
+DSM-5-TR. For nine months, an adult avoids buses and crowded queues because escape or help might be difficult if they become dizzy or panicky. They need a companion, the fear is disproportionate and life is substantially restricted. Which diagnosis best fits this fictional case?
+Answer: B. Agoraphobia
+Agoraphobia concerns situations where escape or help may feel difficult if incapacitating or embarrassing symptoms occur. DSM-5-TR requires fear across at least two specified situation types and a persistent impairing pattern.
+Worked example / practice: A person may fear buses and queues because help feels unavailable, rather than fearing strangers judging their conversational skill.
+
+2.3. The feared judgement
+DSM-5-TR. For a year, an adult fears conversations and meetings because others may notice trembling and judge them negatively. These settings consistently provoke anxiety, are avoided or endured with distress, and disrupt work. Which diagnosis best fits this fictional case?
+Answer: A. Social anxiety disorder
+Social anxiety disorder centres on possible negative evaluation in social or performance situations, with persistent disproportionate fear, avoidance or distressed endurance and impairment. Ordinary shyness alone is insufficient.
+Worked example / practice: Compare fear of being judged while speaking with fear of being unable to escape a building.
+
+3.1. Alertness and noradrenaline
+A manipulation reduces widespread forebrain noradrenaline signalling and alters task-dependent arousal. Which nucleus is the most direct candidate source, rather than a serotonergic, dopaminergic or cholinergic source?
+Answer: A. Locus coeruleus
+The locus coeruleus projects widely and contributes to arousal, attention and responses to salient events.
+Worked example / practice: Use a pairing card: locus coeruleus -> noradrenaline. Raphe nuclei -> serotonin is another useful pairing.
+
+3.2. Improvement without remembering practice
+A patient with bilateral hippocampal injury improves across repeated motor-skill trials but cannot remember the practice sessions. Which additional deficit most closely fits this dissociation?
+Answer: B. Poor acquisition of new episodic relations despite improved motor performance
+New episodic and relational learning can be severely impaired while some procedural learning survives. The finding supports partly distinct memory systems, not an absence of all learning.
+Worked example / practice: Compare recognising the instructor and remembering meeting them yesterday with improving at the repeated movement.
+
+3.3. Amygdala beyond fear
+A region responds during learning about both threatening and rewarding cues, with its response affected by biological significance. Which description best avoids treating that region as a detector of fear alone?
+Answer: B. Learning about biologically significant cues and contributing to emotional responses
+Amygdala circuits contribute to emotional learning and salience, including but not limited to threat processing.
+Worked example / practice: A previously neutral sound can acquire significance through learning. Several connected structures contribute to the response.
+
+4.1. Testing a prediction
+A client predicts that asking a question will lead to ridicule. With a therapist, they plan a manageable test and compare the result with the prediction. What is this?
+Answer: B. A behavioural experiment
+A behavioural experiment gathers evidence about a specific prediction. It is more than simply telling the client to stop worrying.
+Worked example / practice: Prediction: 'Everyone will laugh.' Observable outcome: how people actually respond to one ordinary question.
+
+4.2. Getting moving again
+Which example best illustrates behavioural activation?
+Answer: B. Scheduling a small meaningful activity and reviewing its effect
+Behavioural activation addresses withdrawal and reduced reinforcement through planned engagement. Activities are selected collaboratively and adjusted to circumstances.
+Worked example / practice: A small plan might be a ten-minute walk on Tuesday, followed by a brief note about mood and sense of achievement.
+
+4.3. Looking for evidence
+Which question best represents collaborative cognitive reappraisal?
+Answer: B. What evidence supports this thought, and what evidence complicates it?
+Cognitive reappraisal examines accuracy and usefulness. It does not assume distress is irrational or that real difficulties can be wished away.
+Worked example / practice: 'I failed one exam' is specific evidence. 'I will fail everything forever' is a much broader prediction.
+
+5.1. A change at the clinic
+Read: Ní bheidh an dochtúir ar fáil amárach. Tá coinne nua curtha in áirithe duit don Aoine. Cuir glaoch orainn mura n-oireann sé sin duit. What should the patient do if Friday is unsuitable?
+Answer: B. Phone the clinic to discuss the replacement
+Identify whether the message cancels, postpones or confirms an appointment. A practical reason for a change does not itself tell you the replacement date.
+Worked example / practice: Ní féidir liom teacht inniu; an mbeadh Dé Máirt oiriúnach? asks about Tuesday rather than confirming attendance today.
+
+5.2. A future decision, not a past report
+Complete the firm future decision: Ní ___ mé ticéad amárach; tá ceann agam cheana féin. Choose 'will buy' in the required negative construction.
+Answer: A. cheannóidh
+Ní followed by a future verb expresses a negative future statement. Similar-looking present, past and conditional forms change the time or certainty of the statement.
+Worked example / practice: Ní cheannóidh mé é = I will not buy it; ní cheannóinn é = I would not buy it.
+
+5.3. The condition for joining
+Read: Tá an cheardlann saor in aisce, ach caithfidh tú clárú roimh Dé hAoine. Ní bheidh cead ag daoine gan chlárú freastal uirthi. What must a participant do?
+Answer: A. Register before Friday despite the workshop being free
+A place may depend on registration or payment even if the event is free. Identify the stated condition rather than assuming that free entry means no advance action.
+Worked example / practice: Tá sé saor in aisce, ach caithfidh tú clárú = it is free, but you must register.
+
+6.1. The smallest keyboard step
+How many semitones separate adjacent keys on a conventionally tuned piano, including black keys?
+Answer: B. One
+A semitone is the smallest adjacent-key step in the usual twelve-note equal-tempered keyboard system.
+Worked example / practice: E to F is one semitone even though both are white keys. C to D is two semitones.
+
+6.2. An octave
+How many semitones are in a standard Western octave?
+Answer: B. Twelve
+An octave spans twelve semitones in the twelve-note system, while its diatonic letter-name span counts eight notes inclusively.
+Worked example / practice: C to the next higher C is an octave. The letter names C D E F G A B C count eight positions including both endpoints.
+
+6.3. The treble staff
+In treble clef, what are the staff lines from bottom to top?
+Answer: A. E G B D F
+The treble clef identifies the G line, which is the second line from the bottom. The five lines are E G B D F.
+Worked example / practice: The spaces from bottom to top spell F A C E. Compare lines and spaces rather than memorising them as one mixed list.
+
+Clinical vignettes are fictional educational examples. Brain functions involve networks; a likely quiz answer is not a clinical assessment. Irish follows broadly standard usage; dialect forms may differ.
+
+To stop receiving this newsletter, reply to the sender and ask to be removed.
+
+Past editions: ../index.html

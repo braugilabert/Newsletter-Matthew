@@ -35,7 +35,25 @@
     "irish-006": "2026-11-25",
     "music-004": "2026-11-25",
     "music-005": "2026-11-25",
-    "music-006": "2026-11-25"
+    "music-006": "2026-11-25",
+    "neuropsychology-007": "2026-12-03",
+    "neuropsychology-008": "2026-12-03",
+    "neuropsychology-009": "2026-12-03",
+    "mental_health-007": "2026-12-03",
+    "mental_health-008": "2026-12-03",
+    "mental_health-009": "2026-12-03",
+    "neuroscience-007": "2026-12-03",
+    "neuroscience-008": "2026-12-03",
+    "neuroscience-009": "2026-12-03",
+    "psychotherapy-007": "2026-12-03",
+    "psychotherapy-008": "2026-12-03",
+    "psychotherapy-009": "2026-12-03",
+    "irish-007": "2026-12-03",
+    "irish-008": "2026-12-03",
+    "irish-009": "2026-12-03",
+    "music-007": "2026-12-03",
+    "music-008": "2026-12-03",
+    "music-009": "2026-12-03"
   },
   "news": {
     "fadf6de08845d96029c8c785797a12d488e9e40ff94778e18e3f035b009faa73": "2026-11-20",
@@ -47,7 +65,12 @@
     "45ce63f31b8b6511c0fcbe7b7494ada625edaa32ae32a89c226984d6e3634b18": "2026-11-25",
     "107ca395ea4e7b9a03d4f386f13c681fbc49561282bce071fbd94ef473a39e76": "2026-11-25",
     "20fd7531bd5c9b26fabcdaca634fdacb5de80dc6cb8686ecb33fc3f975ee659c": "2026-11-25",
-    "79ae488486ec3e04ba747fc3f1044ba2a3938eb10b940cdb330c0d87059331e9": "2026-11-25"
+    "79ae488486ec3e04ba747fc3f1044ba2a3938eb10b940cdb330c0d87059331e9": "2026-11-25",
+    "e3b4aa346f4588a0dba9c845a2481feb4190c12d05cfa808d4974df04381fa37": "2026-12-03",
+    "2faf03bf83aec25e14c3b077d97e8753401ce6afe84b1b97e6ec275b06721cfb": "2026-12-03",
+    "f7c374cd136e890668c6b52f0f874a359eed118701ffb2cfa87c9d11f382a42e": "2026-12-03",
+    "c9242b4add87079deb0fb19a1d2cb6ced6f50d5508185be29b962625aacb8e24": "2026-12-03",
+    "b3fb2df26fd96b96fca2eec2fd10718ede5a2fc2c90398aeccca4b686b3ea903": "2026-12-03"
   },
   "editions": {
     "2026-W47": {
@@ -56,6 +79,10 @@
     },
     "2026-W48": {
       "date": "2026-11-25",
+      "status": "sent"
+    },
+    "2026-W49": {
+      "date": "2026-12-03",
       "status": "sent"
     }
   }
