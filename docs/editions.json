@@ -37,5 +37,15 @@
     "news_title": "España: cinco noticias de la semana",
     "file": "editions/2026-W50.html",
     "demo": false
+  },
+  {
+    "id": "2026-W51",
+    "date": "2026-12-16",
+    "title": "Losing the plan",
+    "questions": 18,
+    "subjects": 6,
+    "news_title": "España: cinco noticias de la semana",
+    "file": "editions/2026-W51.html",
+    "demo": false
   }
 ]

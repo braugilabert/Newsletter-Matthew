@@ -1,0 +1,365 @@
+Matt's Newsletter | 2026-W51 | 16 December 2026
+
+Try the questions before the answer key.
+
+
+01. Neuropsychology case files
+Symptoms, brain regions and the most likely syndrome.
+
+1.1. Losing the plan
+Following dorsolateral frontal traumatic injury, a patient repeatedly loses track of a multistep task and keeps applying a rule after it stops working. Which pairing fits?
+
+A. Orbitofrontal syndrome dominated by social disinhibition
+
+B. Dysexecutive syndrome; dorsolateral prefrontal networks
+
+C. Medial frontal syndrome dominated by reduced initiation
+
+D. Hippocampal syndrome dominated by impaired long-term retention
+
+1.2. The missing visual world
+An infarct confined to the right primary visual cortex produces loss of the left half of the visual field in both eyes. The patient notices the problem. Which pairing fits best?
+
+A. Left homonymous hemianopia; right occipital visual cortex
+
+B. Left hemispatial neglect with intact primary visual fields
+
+C. Bitemporal hemianopia from an optic-chiasm lesion
+
+D. Left monocular loss from an optic-nerve lesion
+
+1.3. Sight lost, pupils spared
+After bilateral occipital infarcts, a patient reports no conscious vision despite preserved pupillary light reflexes and normal ocular structures. Which pairing is most likely?
+
+A. Bilateral optic-nerve injury with absent afferent light responses
+
+B. Visual object agnosia with preserved conscious vision
+
+C. Cortical blindness; bilateral primary visual cortex injury
+
+D. Balint syndrome with preserved detection of individual objects
+
+
+02. Mental health case files
+Fictional diagnostic cases: DSM-5-TR and ICD-11.
+
+2.1. The event keeps returning
+DSM-5-TR. Three months after surviving a serious assault, an adult has involuntary trauma memories and nightmares, avoids reminders, feels detached and persistently self-blaming, and is hypervigilant, irritable and sleeping poorly, with substantial impairment. Which diagnosis best fits this fictional case?
+
+A. Acute stress disorder
+
+B. Adjustment disorder
+
+C. Post-traumatic stress disorder
+
+D. Generalized anxiety disorder
+
+2.2. The early aftermath
+DSM-5-TR. Ten days after a life-threatening incident, an adult has severe impairment and nine documented symptoms across intrusion, negative mood, dissociation, avoidance and arousal. The symptoms began after the event and alternative causes are excluded. Which diagnosis best fits this fictional case?
+
+A. Acute stress disorder
+
+B. Post-traumatic stress disorder
+
+C. Adjustment disorder
+
+D. Depersonalization/derealization disorder
+
+2.3. Trauma with broader lasting changes
+ICD-11. After prolonged severe trauma, an adult has months of vivid re-experiencing in the present, avoidance and a persistent sense of threat, plus enduring affect dysregulation, pervasive worthlessness and difficulty sustaining close relationships, with impairment. Which diagnosis best fits this fictional case?
+
+A. Complex post-traumatic stress disorder
+
+B. Post-traumatic stress disorder without disturbances in self-organisation
+
+C. Adjustment disorder
+
+D. Personality disorder with borderline pattern
+
+
+03. Neuroscience
+Neurotransmitters, circuits and how the brain works.
+
+3.1. The action potential rule
+Increasing a sustained input increases spike frequency, but individual spikes measured at the same axonal site retain approximately the same amplitude. Which principle best explains the amplitude result?
+
+A. Each spike grows in amplitude until the maximum firing frequency is reached
+
+B. It is approximately all-or-none once threshold is reached
+
+C. Stronger inputs are encoded primarily by wider rather than more frequent axonal spikes
+
+D. The graded amplitude of the input is preserved as a proportional change in each axonal spike
+
+3.2. From the arriving spike to release
+An action potential still reaches a terminal, but blocking its voltage-gated calcium channels sharply reduces the postsynaptic response. Which link in chemical transmission is most directly disrupted?
+
+A. Postsynaptic calcium entry required for each transmitter molecule to bind
+
+B. Presynaptic calcium influx triggering vesicle fusion and transmitter release
+
+C. Axonal sodium entry required to propagate the arriving spike
+
+D. Enzymatic transmitter breakdown after postsynaptic receptor activation
+
+3.3. Two inputs onto the same neuron
+After strong patterned stimulation of input A, its evoked EPSP remains larger, while an independently tested input B onto the same cell changes little. Which description best fits this finding?
+
+A. A global increase in intrinsic excitability affecting both inputs in the same way
+
+B. A lasting input-specific increase in synaptic effectiveness
+
+C. Short-term facilitation that disappears as soon as the stimulation ends
+
+D. An increase in input B that causes the apparent enhancement of input A
+
+
+04. Psychotherapy toolkit
+Methods, origins and the language of therapy.
+
+4.1. ERP's letters
+In the treatment of OCD, what does ERP stand for?
+
+A. Exposure and response prevention
+
+B. Exposure and reassurance provision
+
+C. Emotional processing and relapse prevention
+
+D. Exposure and reaction postponement
+
+4.2. Negative reinforcement
+A behaviour increases because it removes an unpleasant experience. What is the learning term?
+
+A. Positive reinforcement
+
+B. Negative reinforcement
+
+C. Negative punishment
+
+D. Positive punishment
+
+4.3. Positive reinforcement
+A behaviour becomes more frequent after a rewarding consequence is added. What is this?
+
+A. Negative reinforcement
+
+B. Positive reinforcement
+
+C. Positive punishment
+
+D. Negative punishment
+
+
+05. A little Gaeilge
+Towards B1: messages, meaning and grammar in context.
+
+5.1. A shop’s return conditions
+Read: Is féidir earraí a thabhairt ar ais laistigh de cheithre lá dhéag má tá an admháil agat. Gan admháil, ní dhéanaimid ach malartú. What is offered without a receipt?
+
+A. An exchange rather than a refund
+
+B. A refund within fourteen days
+
+C. No return of any kind
+
+D. A refund only after fourteen days
+
+5.2. Conditions expressed with ar
+Read: Tá imní ar Mháire faoin scrúdú, ach níl imní orm féin. Who is explicitly worried?
+
+A. The speaker, rather than Máire
+
+B. Both Máire and the speaker
+
+C. Máire, rather than the speaker
+
+D. Neither Máire nor the speaker
+
+5.3. Weather and a revised activity
+Read: Má bhíonn sé tirim ar maidin, rachaimid ag siúl. Mura mbíonn, buailfimid le chéile sa chaifé. Which plan depends on dry weather?
+
+A. Meeting in the café regardless
+
+B. Both plans taking place together
+
+C. The walk
+
+D. Cancelling all contact for the day
+
+
+06. Music theory, finally
+A few minutes of practice count. Start here.
+
+6.1. Second inversion
+Which note is in the bass in a second-inversion G major triad?
+
+A. G
+
+B. B
+
+C. D
+
+D. F-sharp
+
+6.2. The tonic
+In D major, which note is the tonic?
+
+A. A
+
+B. D
+
+C. F-sharp
+
+D. C-sharp
+
+6.3. One sharp
+Which major key has a key signature containing only F-sharp?
+
+A. G major
+
+B. E minor
+
+C. D major
+
+D. F major
+
+
+07. España: cinco noticias de la semana
+
+La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado
+elDiario.es — Política | 16 de diciembre de 2026
+https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html
+
+El PP, sobre restringir sanidad universal a inmigrantes ilegales: "Hay que reflexionar sobre la prestación de servicios"
+Europa Press — Nacional | 16 de diciembre de 2026
+https://www.europapress.es/nacional/noticia-pp-restringir-sanidad-universal-inmigrantes-ilegales-hay-reflexionar-prestacion-servicios-20261216142519.html
+
+Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz
+Europa Press — Nacional | 16 de diciembre de 2026
+https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html
+
+El Frente Amplio designa a Colau como portavoz en el Congreso y ella promete no dar "ni un minuto de tregua" a Feijóo
+elDiario.es — Política | 16 de diciembre de 2026
+https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html
+
+Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”
+EL PAÍS — España | 16 de diciembre de 2026
+https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html
+
+
+ANSWER KEY AND WORKED EXAMPLES
+
+1.1. Losing the plan
+Following dorsolateral frontal traumatic injury, a patient repeatedly loses track of a multistep task and keeps applying a rule after it stops working. Which pairing fits?
+Answer: B. Dysexecutive syndrome; dorsolateral prefrontal networks
+Working memory, planning and flexible rule switching depend partly on dorsolateral prefrontal connections. Executive dysfunction is broader than low general intelligence.
+Worked example / practice: Sorting cards by colour, then switching to shape, tests flexibility. Repeating the old rule is called perseveration.
+
+1.2. The missing visual world
+An infarct confined to the right primary visual cortex produces loss of the left half of the visual field in both eyes. The patient notices the problem. Which pairing fits best?
+Answer: A. Left homonymous hemianopia; right occipital visual cortex
+Post-chiasmal visual injury can cause a contralateral homonymous field defect. Awareness and field testing help distinguish this from neglect, although both may coexist.
+Worked example / practice: Cover one eye and then the other: the same half-field deficit in both eyes suggests a lesion behind the optic chiasm.
+
+1.3. Sight lost, pupils spared
+After bilateral occipital infarcts, a patient reports no conscious vision despite preserved pupillary light reflexes and normal ocular structures. Which pairing is most likely?
+Answer: C. Cortical blindness; bilateral primary visual cortex injury
+Pupillary light responses use subcortical pathways and can survive loss of visual cortex function. The pattern points beyond the eyes to bilateral cortical injury.
+Worked example / practice: The pupil reflex and conscious seeing are different functions. List one structure that contributes to each pathway.
+
+2.1. The event keeps returning
+DSM-5-TR. Three months after surviving a serious assault, an adult has involuntary trauma memories and nightmares, avoids reminders, feels detached and persistently self-blaming, and is hypervigilant, irritable and sleeping poorly, with substantial impairment. Which diagnosis best fits this fictional case?
+Answer: C. Post-traumatic stress disorder
+DSM-5-TR PTSD follows qualifying trauma and includes intrusion, avoidance, negative changes in cognition or mood, and arousal/reactivity symptoms lasting over a month with impairment. Trauma exposure alone does not establish PTSD.
+Worked example / practice: Build a symptom timeline and distinguish involuntary re-experiencing from simply choosing to remember an upsetting event.
+
+2.2. The early aftermath
+DSM-5-TR. Ten days after a life-threatening incident, an adult has severe impairment and nine documented symptoms across intrusion, negative mood, dissociation, avoidance and arousal. The symptoms began after the event and alternative causes are excluded. Which diagnosis best fits this fictional case?
+Answer: A. Acute stress disorder
+DSM-5-TR acute stress disorder occurs from three days to one month after qualifying trauma and requires a sufficiently broad impairing symptom pattern. Distress immediately after trauma is not automatically a disorder.
+Worked example / practice: A complete symptom review is needed: timing alone cannot distinguish a diagnosable syndrome from an expected short-term response.
+
+2.3. Trauma with broader lasting changes
+ICD-11. After prolonged severe trauma, an adult has months of vivid re-experiencing in the present, avoidance and a persistent sense of threat, plus enduring affect dysregulation, pervasive worthlessness and difficulty sustaining close relationships, with impairment. Which diagnosis best fits this fictional case?
+Answer: A. Complex post-traumatic stress disorder
+ICD-11 complex PTSD includes the core PTSD pattern plus persistent problems regulating affect, a pervasive negative self-concept and relationship difficulties. DSM-5-TR does not list complex PTSD as a separate diagnosis.
+Worked example / practice: Keep the named classification in view: similar clinical features may be organised differently across diagnostic systems.
+
+3.1. The action potential rule
+Increasing a sustained input increases spike frequency, but individual spikes measured at the same axonal site retain approximately the same amplitude. Which principle best explains the amplitude result?
+Answer: B. It is approximately all-or-none once threshold is reached
+Stronger input often changes firing frequency or recruits more neurons rather than simply scaling individual action-potential amplitude.
+Worked example / practice: Compare a stronger sensory stimulus with more frequent spikes, rather than imagining each spike becoming proportionally taller.
+
+3.2. From the arriving spike to release
+An action potential still reaches a terminal, but blocking its voltage-gated calcium channels sharply reduces the postsynaptic response. Which link in chemical transmission is most directly disrupted?
+Answer: B. Presynaptic calcium influx triggering vesicle fusion and transmitter release
+Terminal calcium entry couples electrical arrival to vesicle fusion. Preserved spike arrival with reduced release localises the disruption downstream of axonal propagation and upstream of postsynaptic receptor activation.
+Worked example / practice: Keep the sequence separate: axonal spike, terminal calcium entry, vesicle fusion, receptor activation.
+
+3.3. Two inputs onto the same neuron
+After strong patterned stimulation of input A, its evoked EPSP remains larger, while an independently tested input B onto the same cell changes little. Which description best fits this finding?
+Answer: B. A lasting input-specific increase in synaptic effectiveness
+Selective enhancement of A supports input-specific potentiation rather than a uniform increase in excitability affecting all inputs equally. The observation does not identify every molecular mechanism involved.
+Worked example / practice: Compare an affected and an unaffected input on the same cell before concluding that the whole neuron simply became more excitable.
+
+4.1. ERP's letters
+In the treatment of OCD, what does ERP stand for?
+Answer: A. Exposure and response prevention
+ERP combines exposure to relevant triggers with reducing compulsive responses. It is a specific clinical method that should be tailored professionally.
+Worked example / practice: A conceptual example is encountering uncertainty while practising not performing the usual ritual; it is not a request to improvise treatment.
+
+4.2. Negative reinforcement
+A behaviour increases because it removes an unpleasant experience. What is the learning term?
+Answer: B. Negative reinforcement
+Negative means something is removed; reinforcement means the behaviour becomes more likely. It does not mean the behaviour is morally bad.
+Worked example / practice: Fastening a seat belt stops an annoying alarm, making fastening more likely. That illustrates negative reinforcement.
+
+4.3. Positive reinforcement
+A behaviour becomes more frequent after a rewarding consequence is added. What is this?
+Answer: B. Positive reinforcement
+Positive means something is added, and reinforcement means behaviour increases. Whether a consequence reinforces must be judged by its effect.
+Worked example / practice: If praise follows practice and practice becomes more frequent, the praise has functioned as a reinforcer in that situation.
+
+5.1. A shop’s return conditions
+Read: Is féidir earraí a thabhairt ar ais laistigh de cheithre lá dhéag má tá an admháil agat. Gan admháil, ní dhéanaimid ach malartú. What is offered without a receipt?
+Answer: A. An exchange rather than a refund
+Conditions such as a receipt, time limit or original state determine what the shop offers. Distinguish a refund from an exchange and a general rule from an exception.
+Worked example / practice: Malartú means an exchange; aisíoc refers to a refund.
+
+5.2. Conditions expressed with ar
+Read: Tá imní ar Mháire faoin scrúdú, ach níl imní orm féin. Who is explicitly worried?
+Answer: C. Máire, rather than the speaker
+Irish commonly expresses hunger, thirst and worry using a noun plus ar. Track who experiences the condition: orm is me, ort is you, air is him and uirthi is her.
+Worked example / practice: Tá imní orm faoi Mháire expresses my worry about Máire, not necessarily Máire’s own feeling.
+
+5.3. Weather and a revised activity
+Read: Má bhíonn sé tirim ar maidin, rachaimid ag siúl. Mura mbíonn, buailfimid le chéile sa chaifé. Which plan depends on dry weather?
+Answer: C. The walk
+Distinguish the condition for an activity from a confirmed cancellation. Má introduces an open condition; otherwise and a fallback arrangement keep the outcome conditional.
+Worked example / practice: Má bhíonn sé tirim, rachaimid amach = if it is dry, we will go out.
+
+6.1. Second inversion
+Which note is in the bass in a second-inversion G major triad?
+Answer: C. D
+G major contains G B D. Second inversion places the fifth, D, in the bass.
+Worked example / practice: Write three positions: G B D; B D G; D G B. Identify the lowest note in each.
+
+6.2. The tonic
+In D major, which note is the tonic?
+Answer: B. D
+The tonic is scale degree one and the tonal centre of the key. D major begins and resolves around D.
+Worked example / practice: The dominant of D major is A, scale degree five. Tonic and dominant are different roles.
+
+6.3. One sharp
+Which major key has a key signature containing only F-sharp?
+Answer: A. G major
+G major uses F-sharp to preserve the major-scale interval pattern. F major instead uses B-flat.
+Worked example / practice: Write G A B C D E F-sharp G. Check the final semitone from F-sharp to G.
+
+Clinical vignettes are fictional educational examples. Brain functions involve networks; a likely quiz answer is not a clinical assessment. Irish follows broadly standard usage; dialect forms may differ.
+
+To stop receiving this newsletter, reply to the sender and ask to be removed.
+
+Past editions: ../index.html
