@@ -1,0 +1,365 @@
+Matt's Newsletter | 2026-W52 | 23 December 2026
+
+Try the questions before the answer key.
+
+
+01. Neuropsychology case files
+Symptoms, brain regions and the most likely syndrome.
+
+1.1. The scene will not come together
+After bilateral parieto-occipital injury, a patient sees individual objects but cannot take in a whole scene, reaches inaccurately under visual guidance and struggles to shift gaze voluntarily. Which pairing fits?
+
+A. Left hemispatial neglect with visual extinction
+
+B. Gerstmann syndrome with constructional difficulty
+
+C. Balint syndrome; bilateral dorsal visual networks
+
+D. Posterior cortical aphasia with impaired sentence comprehension
+
+1.2. Tremor near the target
+After a right cerebellar stroke, a patient overshoots with the right hand on finger-to-nose testing and develops tremor as the finger approaches the target. Joint-position sense is intact and the errors persist with visual guidance. Which pairing fits?
+
+A. Right-sided dysmetria and intention tremor; right cerebellar circuitry
+
+B. Right sensory ataxia from impaired proprioception
+
+C. Right corticospinal weakness without coordination loss
+
+D. Parkinsonian resting tremor from basal ganglia dysfunction
+
+1.3. The phantom smell
+A person has recurrent brief stereotyped episodes of an unusual smell, a rising stomach sensation and impaired awareness. Video-EEG localises seizures to the right mesial temporal region. Which pairing fits best?
+
+A. Focal temporal seizures; mesial temporal networks
+
+B. Focal occipital seizures with spread to visual association areas
+
+C. Focal frontal seizures with impaired awareness
+
+D. Generalised absence seizures with brief impaired awareness
+
+
+02. Mental health case files
+Fictional diagnostic cases: DSM-5-TR and ICD-11.
+
+2.1. A response to an identifiable change
+DSM-5-TR. Within a month of an unwanted relocation, an adult develops disproportionate distress and functional difficulty. Assessment finds no full depressive, anxiety or trauma-related syndrome, and no other better explanation. Which diagnosis best fits this fictional case?
+
+A. Major depressive disorder
+
+B. Generalized anxiety disorder
+
+C. Acute stress disorder
+
+D. Adjustment disorder
+
+2.2. Grief beyond the expected course
+DSM-5-TR, adult cases. Fourteen months after a close relative died, an adult has intense yearning nearly every day, identity disruption, disbelief, emotional numbness and inability to re-engage in life for over a month, with impairment well beyond cultural expectations. Which diagnosis best fits this fictional case?
+
+A. Major depressive disorder
+
+B. Prolonged grief disorder
+
+C. Adjustment disorder
+
+D. Post-traumatic stress disorder
+
+2.3. The classification changes the time rule
+ICD-11, adult cases. Eight months after a close person’s death, an adult has pervasive yearning, persistent preoccupation, intense emotional pain and inability to re-engage in life, causing serious impairment and clearly exceeding cultural expectations. Which diagnosis best fits this fictional case?
+
+A. Post-traumatic stress disorder
+
+B. Adjustment disorder
+
+C. Prolonged grief disorder
+
+D. Depressive episode
+
+
+03. Neuroscience
+Neurotransmitters, circuits and how the brain works.
+
+3.1. The body map
+Stimulation of neighbouring fingers produces neighbouring cortical responses, while the hand occupies more cortical territory than some larger body parts. Which mapping principle best describes the spatial ordering?
+
+A. Neighbouring neurons representing successive moments within the same movement
+
+B. Equal cortical areas assigned in proportion to the physical size of each body region
+
+C. Neighbouring neural populations represent related parts of the body
+
+D. Neighbouring populations representing increasing stimulus intensity rather than body position
+
+3.2. Holding a rule through interference
+A person names familiar objects accurately but loses the task rule during distraction and keeps applying an outdated rule after feedback changes. Which operation is most relevant to prefrontal control networks?
+
+A. Retrieving long-established word meanings independent of task demands
+
+B. Calibrating the force and timing of a practised reaching movement
+
+C. Maintaining a task rule and flexibly updating it when contingencies change
+
+D. Binding the locations of objects into a newly learned spatial episode
+
+3.3. An error-driven adjustment disappears
+After cerebellar injury, a person retains strength but poorly adjusts reaching movements when visual feedback is systematically shifted. Which account best distinguishes calibration from primary weakness?
+
+A. Reduced primary motor output with an otherwise intact trial-by-trial calibration mechanism
+
+B. Impaired prediction-error-based calibration rather than a primary loss of strength
+
+C. Impaired action selection despite intact prediction-based updating once an action is selected
+
+D. Loss of visual object identity rather than an altered relation between movement and feedback
+
+
+04. Psychotherapy toolkit
+Methods, origins and the language of therapy.
+
+4.1. Psychoanalysis and its origins
+Which historical figure is most closely associated with the founding of psychoanalysis?
+
+A. Sigmund Freud
+
+B. Pierre Janet
+
+C. Carl Jung
+
+D. Alfred Adler
+
+4.2. Free association
+What does free association ask a person to do?
+
+A. Describe the most emotionally important memory in chronological order
+
+B. Say what comes to mind with as little deliberate censorship as possible
+
+C. Use a selected image as the starting point for a therapist-directed narrative
+
+D. Monitor each emerging thought and evaluate the evidence for it
+
+4.3. Transference
+In psychodynamic terminology, what is transference?
+
+A. The therapist's emotional reactions elicited during the session
+
+B. A client's conscious imitation of a therapist's way of speaking
+
+C. Patterns of feeling and expectation from other relationships emerging in the therapeutic relationship
+
+D. A therapist's tentative explanation linking current symptoms to earlier experience
+
+
+05. A little Gaeilge
+Towards B1: messages, meaning and grammar in context.
+
+5.1. Who prefers which option?
+Read: Is fearr le Seán tae ná caife, ach is fearr liomsa caife. Which statement preserves both preferences?
+
+A. Seán prefers tea, while the speaker prefers coffee
+
+B. Seán and the speaker both prefer tea
+
+C. Seán prefers coffee, while the speaker prefers tea
+
+D. Both people prefer coffee
+
+5.2. Before, after and enough time
+Read: Fágann an bus ag 8.10 agus sroicheann sé an baile ag 8.50. Tosaíonn an obair ag 9.00, ach tá fiche nóiméad siúil ón stad go dtí an oifig. What is the problem with this bus?
+
+A. It arrives twenty minutes after work starts
+
+B. It leaves after the speaker should already be at work
+
+C. It leaves too little time to walk to work by nine
+
+D. It arrives exactly when work starts with no walk needed
+
+5.3. Wanting something and needing something
+Read: Ba mhaith liom carr nua, ach níl sé de dhíth orm. Tá rothar maith agam cheana féin. Which claim is made?
+
+A. A new car is wanted but not needed
+
+B. A new car is needed but not wanted
+
+C. A new bicycle has already been bought instead
+
+D. The speaker has neither a car nor a bicycle
+
+
+06. Music theory, finally
+A few minutes of practice count. Start here.
+
+6.1. One flat
+Which major key has a key signature containing only B-flat?
+
+A. B-flat major
+
+B. C major
+
+C. F major
+
+D. G major
+
+6.2. Relative minor
+What is the relative natural minor key of C major?
+
+A. C minor
+
+B. A minor
+
+C. E minor
+
+D. D minor
+
+6.3. Parallel minor
+What is the parallel minor key of C major?
+
+A. A minor
+
+B. E-flat minor
+
+C. C minor
+
+D. G minor
+
+
+07. España: cinco noticias de la semana
+
+El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve "al 50%"
+elDiario.es — Política | 22 de diciembre de 2026
+https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html
+
+Vox nombra portavoz en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como 'número dos'
+Europa Press — Nacional | 23 de diciembre de 2026
+https://www.europapress.es/nacional/noticia-vox-nombra-portavoz-congreso-carlos-hernandez-quero-mantiene-figaredo-numero-dos-20261223144047.html
+
+Estos son los 350 diputados de la XVI legislatura en el Congreso
+elDiario.es — Política | 23 de diciembre de 2026
+https://www.eldiario.es/politica/son-350-diputados-xvi-legislatura-congreso_1_13754834.html
+
+Álvarez de Toledo busca regenerar el Congreso ejerciendo con "independencia" y con el español como "lengua común"
+Europa Press — Nacional | 23 de diciembre de 2026
+https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html
+
+España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?
+EL PAÍS — España | 23 de diciembre de 2026
+https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html
+
+
+ANSWER KEY AND WORKED EXAMPLES
+
+1.1. The scene will not come together
+After bilateral parieto-occipital injury, a patient sees individual objects but cannot take in a whole scene, reaches inaccurately under visual guidance and struggles to shift gaze voluntarily. Which pairing fits?
+Answer: C. Balint syndrome; bilateral dorsal visual networks
+The classic triad is simultanagnosia, optic ataxia and ocular apraxia. It reflects impaired visuospatial integration, rather than a simple acuity problem.
+Worked example / practice: A patient may identify one tree but struggle with the whole forest. That illustrates the scene-integration component, simultanagnosia.
+
+1.2. Tremor near the target
+After a right cerebellar stroke, a patient overshoots with the right hand on finger-to-nose testing and develops tremor as the finger approaches the target. Joint-position sense is intact and the errors persist with visual guidance. Which pairing fits?
+Answer: A. Right-sided dysmetria and intention tremor; right cerebellar circuitry
+Cerebellar hemisphere lesions often impair coordination on the same side of the body. Dysmetria is inaccurate movement range; intention tremor increases near a target.
+Worked example / practice: Contrast this with a resting tremor: here the movement becomes less accurate as the hand approaches the target.
+
+1.3. The phantom smell
+A person has recurrent brief stereotyped episodes of an unusual smell, a rising stomach sensation and impaired awareness. Video-EEG localises seizures to the right mesial temporal region. Which pairing fits best?
+Answer: A. Focal temporal seizures; mesial temporal networks
+Brief stereotyped auras with impaired awareness are compatible with temporal seizures. Symptoms alone do not reliably establish side; the EEG supplies that information here.
+Worked example / practice: Separate the questions: what suggests a seizure, and what establishes the side? In this case, stereotyped episodes suggest the first; video-EEG helps with the second.
+
+2.1. A response to an identifiable change
+DSM-5-TR. Within a month of an unwanted relocation, an adult develops disproportionate distress and functional difficulty. Assessment finds no full depressive, anxiety or trauma-related syndrome, and no other better explanation. Which diagnosis best fits this fictional case?
+Answer: D. Adjustment disorder
+Adjustment disorder involves an impairing or disproportionate response to an identifiable stressor, without a better-fitting disorder. In DSM-5-TR, onset is within three months; duration rules refer to the course of the stressor and its consequences.
+Worked example / practice: A stressor does not automatically make adjustment disorder correct: first check whether another full syndrome better explains the symptoms.
+
+2.2. Grief beyond the expected course
+DSM-5-TR, adult cases. Fourteen months after a close relative died, an adult has intense yearning nearly every day, identity disruption, disbelief, emotional numbness and inability to re-engage in life for over a month, with impairment well beyond cultural expectations. Which diagnosis best fits this fictional case?
+Answer: B. Prolonged grief disorder
+DSM-5-TR prolonged grief disorder in adults requires the death to have occurred at least 12 months earlier, persistent core grief and additional symptoms with impairment beyond cultural expectations. Duration alone never establishes it.
+Worked example / practice: Separate yearning focused on the deceased from pervasive loss of pleasure across all areas, while recognising that disorders can coexist.
+
+2.3. The classification changes the time rule
+ICD-11, adult cases. Eight months after a close person’s death, an adult has pervasive yearning, persistent preoccupation, intense emotional pain and inability to re-engage in life, causing serious impairment and clearly exceeding cultural expectations. Which diagnosis best fits this fictional case?
+Answer: C. Prolonged grief disorder
+ICD-11 prolonged grief disorder uses a minimum of six months after bereavement and requires grief that clearly exceeds expected social, cultural or religious norms with impairment. DSM-5-TR uses 12 months for adults.
+Worked example / practice: A person eight months after a death can be evaluated differently under the two manuals; neither manual diagnoses a disorder from elapsed time alone.
+
+3.1. The body map
+Stimulation of neighbouring fingers produces neighbouring cortical responses, while the hand occupies more cortical territory than some larger body parts. Which mapping principle best describes the spatial ordering?
+Answer: C. Neighbouring neural populations represent related parts of the body
+Somatosensory and motor cortices contain organised body maps. Representation size reflects processing demands, not just body-part size.
+Worked example / practice: Hands and lips take up disproportionately large cortical territory compared with some larger body parts.
+
+3.2. Holding a rule through interference
+A person names familiar objects accurately but loses the task rule during distraction and keeps applying an outdated rule after feedback changes. Which operation is most relevant to prefrontal control networks?
+Answer: C. Maintaining a task rule and flexibly updating it when contingencies change
+The dissociation points towards working-memory and flexible control demands rather than primary loss of object meaning. These functions depend on networks, not one isolated prefrontal location.
+Worked example / practice: Knowing a rule and keeping it active while updating it are separable task demands.
+
+3.3. An error-driven adjustment disappears
+After cerebellar injury, a person retains strength but poorly adjusts reaching movements when visual feedback is systematically shifted. Which account best distinguishes calibration from primary weakness?
+Answer: B. Impaired prediction-error-based calibration rather than a primary loss of strength
+Cerebellar circuits contribute to adapting predictions and movement parameters from error. Preserved strength with impaired adaptation is not well explained by a primary reduction in motor force alone.
+Worked example / practice: Measure adaptation across trials as well as how forcefully the person can move on a single trial.
+
+4.1. Psychoanalysis and its origins
+Which historical figure is most closely associated with the founding of psychoanalysis?
+Answer: A. Sigmund Freud
+Freud developed psychoanalysis in the late nineteenth and early twentieth centuries. Later psychodynamic schools revised and expanded many of its ideas.
+Worked example / practice: Do not merge all therapies into one lineage: person-centred therapy is associated with Rogers, while psychoanalysis is historically linked to Freud.
+
+4.2. Free association
+What does free association ask a person to do?
+Answer: B. Say what comes to mind with as little deliberate censorship as possible
+Free association is associated with psychoanalytic methods for exploring patterns, meanings and unconscious processes.
+Worked example / practice: A conversation may move from a recent disagreement to an earlier memory; the therapist explores possible connections rather than using a fixed answer key.
+
+4.3. Transference
+In psychodynamic terminology, what is transference?
+Answer: C. Patterns of feeling and expectation from other relationships emerging in the therapeutic relationship
+Transference refers to how relational expectations can shape experience with the therapist. Its interpretation depends on the clinical context.
+Worked example / practice: A client expects a therapist to be critical in the same way an earlier authority figure was; that expectation can become material for exploration.
+
+5.1. Who prefers which option?
+Read: Is fearr le Seán tae ná caife, ach is fearr liomsa caife. Which statement preserves both preferences?
+Answer: A. Seán prefers tea, while the speaker prefers coffee
+Is fearr le expresses preference; the pronoun identifies whose preference is meant. Liom is me, leat is you, leis is him and léi is her. Preserve both the person and the comparison.
+Worked example / practice: Is fearr léi tae ná caife = She prefers tea to coffee.
+
+5.2. Before, after and enough time
+Read: Fágann an bus ag 8.10 agus sroicheann sé an baile ag 8.50. Tosaíonn an obair ag 9.00, ach tá fiche nóiméad siúil ón stad go dtí an oifig. What is the problem with this bus?
+Answer: C. It leaves too little time to walk to work by nine
+Work out the order of events and any time interval. Mentioning one service does not establish it is the service that can meet the stated deadline.
+Worked example / practice: Roimh means before; tar éis means after. Relate both times to the required arrival.
+
+5.3. Wanting something and needing something
+Read: Ba mhaith liom carr nua, ach níl sé de dhíth orm. Tá rothar maith agam cheana féin. Which claim is made?
+Answer: A. A new car is wanted but not needed
+Ba mhaith liom expresses a wish or polite request. Tá ... de dhíth orm and teastaíonn ... uaim express a need. A contrast can make one item wanted but another necessary.
+Worked example / practice: Ba mhaith liom caife, ach tá uisce de dhíth orm = I would like coffee, but I need water.
+
+6.1. One flat
+Which major key has a key signature containing only B-flat?
+Answer: C. F major
+F major needs B-flat to make the fourth scale degree fit the major-scale pattern.
+Worked example / practice: Write F G A B-flat C D E F. The semitone steps are A-B-flat and E-F.
+
+6.2. Relative minor
+What is the relative natural minor key of C major?
+Answer: B. A minor
+Relative major and minor keys share a key signature. A natural minor uses the same unaltered note collection as C major.
+Worked example / practice: C major centres on C; A minor centres on A. Shared notes do not mean the tonal centre is identical.
+
+6.3. Parallel minor
+What is the parallel minor key of C major?
+Answer: C. C minor
+Parallel keys share a tonic. Relative keys share a key signature. C minor and C major both centre on C.
+Worked example / practice: Compare C major: C D E F G A B. C natural minor: C D E-flat F G A-flat B-flat.
+
+Clinical vignettes are fictional educational examples. Brain functions involve networks; a likely quiz answer is not a clinical assessment. Irish follows broadly standard usage; dialect forms may differ.
+
+To stop receiving this newsletter, reply to the sender and ask to be removed.
+
+Past editions: ../index.html

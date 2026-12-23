@@ -47,5 +47,15 @@
     "news_title": "España: cinco noticias de la semana",
     "file": "editions/2026-W51.html",
     "demo": false
+  },
+  {
+    "id": "2026-W52",
+    "date": "2026-12-23",
+    "title": "The scene will not come together",
+    "questions": 18,
+    "subjects": 6,
+    "news_title": "España: cinco noticias de la semana",
+    "file": "editions/2026-W52.html",
+    "demo": false
   }
 ]
